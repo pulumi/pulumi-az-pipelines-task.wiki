@@ -1,4 +1,4 @@
-Releasing a new version (for Pulumi employees only)
+## Releasing a new version (for Pulumi employees only)
 
 - Navigate to the Azure DevOps organization https://dev.azure.com/pulumi.
 - Navigate to the Releases page of the Pulumi Pipelines Task project.
