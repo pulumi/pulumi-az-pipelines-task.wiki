@@ -1,4 +1,4 @@
-## Releasing a new version (for Pulumi employees only)
+## Releasing a new version (for Pulumi employees)
 
 - Navigate to the Azure DevOps organization https://dev.azure.com/pulumi.
 - Navigate to the Releases page of the Pulumi Pipelines Task project.
@@ -24,3 +24,15 @@ Then click on the **Publish VSIX** stage, which will be waiting for your approva
 Now you should see the **Deploy** button.
 
 ![Screenshot_2019-05-01 Publish Pulumi Task Extension - Release-3 - Pipelines(1)](https://user-images.githubusercontent.com/1466314/57033677-64e56380-6c02-11e9-8379-49cb310d941a.png)
+
+## Bump versions and commit
+
+The Azure Pipelines build will automatically bump the version in order to generate the required artifact. However, we do commit/push the modified version numbers automatically at the time of this writing. The reason for this is, we don't end up publishing every single built artifact automatically either. We manually pick an artifact to be published through the Azure Pipelines' Release process.
+
+When an artifact is published, its version number can then be reflected in the source as well. This activity can happen as soon as possible after publishing a version to the marketplace. It is not a prerequisite. It will be good to keep the version number in the source in-sync with what is in the marketplace.
+
+Bump the version number to match the latest version in the marketplace in the following files:
+- `vss-extension.json`
+- `buildAndReleaseTask/task.json`
+
+Just commit the changes and push up.
