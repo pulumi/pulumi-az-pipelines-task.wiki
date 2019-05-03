@@ -35,4 +35,4 @@ Bump the version number to match the latest version in the marketplace in the fo
 - `vss-extension.json`
 - `buildAndReleaseTask/task.json`
 
-Just commit the changes and push up.
+Commit the changes with `[skip ci]` at the end of your commit message. This will prevent Azure Pipelines from kicking off a build when you push up this change. For example, `git commit -am "Bumped version to 0.1.15. [skip ci]"`
